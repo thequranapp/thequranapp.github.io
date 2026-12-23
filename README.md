@@ -15,7 +15,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Daily and duas:** Al-Kahf for Friday, Ayat al-Kursi and other passages people read often, the Rabbana duas and the sajdah ayahs
 - **Learn Arabic:** the 500 most common words of the Quran, 5 to 10 a day, with sound, meanings, real ayahs and spaced revision
 - **Prayer times and Qibla:** twelve methods, Hanafi or Shafi'i Asr, rules for short summer nights, a month timetable, and a Qibla compass that is calibrated before use, warns when it is unsteady and can be set by the sun. Today's times open from any section. No adhan or reminders
-- **Offline file:** Settings can make one HTML file with the text, translations and tafsirs, for your own use. Please don't share it
+- **Offline file:** Settings can make one HTML file with the text, translations and tafsirs, about 30 to 60 MB and without sound, for your own use. Please don't share it
 
 ## Text and sources
 
@@ -29,7 +29,7 @@ Prayer times are worked out on the device from the sun's position. Follow your m
 
 ## Privacy
 
-No accounts, adverts or trackers. Your location, saved ayahs, notes, the Hifz and khatm plans, Learn Arabic progress, typed searches and recitation stay on your device. A backup file you save includes your place for prayer times. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback opens your own email app with the app version and device type filled in, and nothing is sent until you send it.
+No accounts, adverts or trackers. Your location, saved ayahs, notes, the Hifz and khatm plans, Learn Arabic progress, typed searches and recitation stay on your device. A backup file you save holds your settings, saved ayahs, notes, Hifz, khatm and Learn Arabic progress, and your place for prayer times. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback opens your own email app with the app version, screen size and phone and browser type filled in, and nothing is sent until you send it.
 
 ## Files
 
