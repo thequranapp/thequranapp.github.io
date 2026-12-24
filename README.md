@@ -7,6 +7,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 ## What it does
 
 - **Read:** all 114 surahs, word by word, with 8 Urdu (one in Roman Urdu) and 6 English translations, a word-by-word view with the meaning under each word, a 15-line Mushaf page view, page, hizb and ruku markers, auto-scroll, tafsir, tajwid colours for all rules or one at a time, bars that slide away on phones, 12 reciters, optional transliteration, dark and warm paper themes, seven colours, and buttons to jump to the start, end or any ayah
+- **Open as a book:** the Quran full screen, laid out like the 15-line Madinah Mushaf, with two facing pages when the device is sideways and a page that turns
 - **Listen:** lock screen and headphone controls, repeat a range, sleep timer, carry on to the next surah
 - **Keep:** saved ayahs with private notes and tags, copy or share an ayah as text or a picture, a khatm plan, a list of juz
 - **Search:** ask about a topic, by typing or by voice in English or Urdu, or find a word, every place it comes, and all words from the same Arabic root
