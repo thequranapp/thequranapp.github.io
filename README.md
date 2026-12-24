@@ -17,7 +17,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Learn Arabic:** the 500 most common words of the Quran, 5 to 10 a day, with sound, meanings, real ayahs and spaced revision
 - **Prayer times and Qibla:** twelve methods, Hanafi or Shafi'i Asr, rules for short summer nights, a month timetable, and a Qibla compass that is calibrated before use, warns when it is unsteady and can be set by the sun. Today's times open from any section. No adhan or reminders
 - **Masjids nearby:** a list of the nearest masjids with distance and directions, from OpenStreetMap, and a Google Maps search. The list is off until you turn it on
-- **Without internet:** surahs, translations and tafsirs you open stay on your device for up to a week. Saved surahs and translations are renewed while you are online
+- **Without internet:** surahs, translations and tafsirs you open stay on your device for up to a week. In Settings you can keep the whole Quran for longer, with word meanings, your chosen translations and tafsir, and search. That copy is checked for corrections every few days while you are online, through the Quran Foundation's Content Sync service
 
 Short tips show what each button does the first time a section opens, then disappear. Settings can turn them off or show them again.
 
@@ -46,7 +46,7 @@ No accounts, adverts or trackers. Your exact location, saved ayahs, notes, the H
 | File | Purpose |
 |---|---|
 | `index.html` | The whole app |
-| `manifest.json`, `sw.js`, `icon-*.png` | Let it be installed and opened without internet. Only surahs opened in the past week are available without internet |
+| `manifest.json`, `sw.js`, `icon-*.png` | Let it be installed and opened without internet. Surahs opened in the past week, or the whole Quran if you chose to keep it, are available without internet |
 | `privacy.html` | Privacy policy and terms of use |
 
 The app gets its text through a small server on Cloudflare, kept in the separate `quran-server` repository, which holds the Quran Foundation keys as Cloudflare secrets. No key belongs in this repository. If the server has a problem, the app uses the Quran Foundation's older service.
