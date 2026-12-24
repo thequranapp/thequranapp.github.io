@@ -16,6 +16,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Namaz:** how to pray, step by step, for the five daily prayers, Jumu'ah, witr and sunnah prayers, with the Arabic, how to say it, and English and Urdu meanings. Also rak'ahs, wudu, sajdah sahw and what breaks the prayer. Hanafi method, for men or women, alone or behind an imam
 - **Learn Arabic:** the 500 most common words of the Quran, 5 to 10 a day, with sound, meanings, real ayahs and spaced revision
 - **Prayer times and Qibla:** twelve methods, Hanafi or Shafi'i Asr, rules for short summer nights, a month timetable, and a Qibla compass that is calibrated before use, warns when it is unsteady and can be set by the sun. Today's times open from any section. No adhan or reminders
+- **Masjids nearby:** a list of the nearest masjids with distance and directions, from OpenStreetMap, and a Google Maps search. The list is off until you turn it on
 - **Offline file:** Settings can make one HTML file with the text, translations and tafsirs, about 30 to 60 MB and without sound, for your own use. Please don't share it
 
 Short tips show what each button does the first time a section opens, then disappear. Settings can turn them off or show them again.
@@ -32,9 +33,11 @@ The Namaz guide, topic list, key ayahs and tajwid guide were written for this ap
 
 Prayer times are worked out on the device from the sun's position. Follow your mosque if its times differ. Magnetic north is corrected with the World Magnetic Model 2025 (NOAA and the British Geological Survey, public domain).
 
+Nearby masjids are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the Open Database Licence. Some may be missing or out of date.
+
 ## Privacy
 
-No accounts, adverts or trackers. Your location, saved ayahs, notes, the Hifz and khatm plans, Learn Arabic progress, typed searches and recitation stay on your device. A backup file you save holds your settings, saved ayahs, notes, Hifz, khatm and Learn Arabic progress, and your place for prayer times. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback opens your own email app with the app version, screen size and phone and browser type filled in, and nothing is sent until you send it.
+No accounts, adverts or trackers. Your exact location, saved ayahs, notes, the Hifz and khatm plans, Learn Arabic progress, typed searches and recitation stay on your device. A backup file you save holds your settings, saved ayahs, notes, Hifz, khatm and Learn Arabic progress, and your place for prayer times. If you turn on the list of nearby masjids, your place, rounded to about 1 km, is sent to a free map service: [Private.coffee](https://overpass.private.coffee/), or [ovp.dresel.systems](https://ovp.dresel.systems/en/) if it is busy. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback opens your own email app with the app version, screen size and phone and browser type filled in, and nothing is sent until you send it.
 
 ## Files
 
