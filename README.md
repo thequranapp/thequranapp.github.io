@@ -17,13 +17,13 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Learn Arabic:** the 500 most common words of the Quran, 5 to 10 a day, with sound, meanings, real ayahs and spaced revision
 - **Prayer times and Qibla:** twelve methods, Hanafi or Shafi'i Asr, rules for short summer nights, a month timetable, and a Qibla compass that is calibrated before use, warns when it is unsteady and can be set by the sun. Today's times open from any section. No adhan or reminders
 - **Masjids nearby:** a list of the nearest masjids with distance and directions, from OpenStreetMap, and a Google Maps search. The list is off until you turn it on
-- **Offline file:** Settings can make one HTML file with the text, translations and tafsirs, about 30 to 60 MB and without sound, for your own use. Please don't share it
+- **Without internet:** surahs, translations and tafsirs you open stay on your device for up to a week. Saved surahs and translations are renewed while you are online
 
 Short tips show what each button does the first time a section opens, then disappear. Settings can turn them off or show them again.
 
 ## Text and sources
 
-The Arabic is the King Fahd Complex text in the reading of Hafs from Asim, supplied by Quran.com. Each surah, and the copy used for search results, is checked against a stored fingerprint before it is shown. Full credits are in the app under Settings, Sources.
+The Arabic is the King Fahd Complex text in the reading of Hafs from Asim, supplied by the Quran Foundation, which runs Quran.com. My Quran App is independent and is not an official Quran Foundation app. Each surah, and the copy used for search results, is checked against a stored fingerprint before it is shown. Full credits are in the app under Settings, Sources.
 
 Arabic roots come from the [Quranic Arabic Corpus](https://corpus.quran.com) 0.4, copyright 2011 Kais Dukes, GNU General Public License, downloaded unchanged from jsDelivr when first used. The Learn Arabic word list is counted from the same file, on your device.
 
@@ -37,6 +37,8 @@ Nearby masjids are © [OpenStreetMap contributors](https://www.openstreetmap.org
 
 ## Privacy
 
+The full [privacy policy and terms of use](https://thequranapp.github.io/privacy.html) are in `privacy.html`.
+
 No accounts, adverts or trackers. Your exact location, saved ayahs, notes, the Hifz and khatm plans, Learn Arabic progress, typed searches and recitation stay on your device. A backup file you save holds your settings, saved ayahs, notes, Hifz, khatm and Learn Arabic progress, and your place for prayer times. If you turn on the list of nearby masjids, your place, rounded to about 1 km, is sent to a free map service: [Private.coffee](https://overpass.private.coffee/), or [ovp.dresel.systems](https://ovp.dresel.systems/en/) if it is busy. Google sees a masjid search or directions only when you tap a Google Maps button. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback opens your own email app with the app version, screen size and phone and browser type filled in, and nothing is sent until you send it.
 
 ## Files
@@ -44,10 +46,13 @@ No accounts, adverts or trackers. Your exact location, saved ayahs, notes, the H
 | File | Purpose |
 |---|---|
 | `index.html` | The whole app |
-| `manifest.json`, `sw.js`, `icon-*.png` | Let it be installed and opened without internet. Only surahs already opened or saved are available offline |
+| `manifest.json`, `sw.js`, `icon-*.png` | Let it be installed and opened without internet. Only surahs opened in the past week are available without internet |
+| `privacy.html` | Privacy policy and terms of use |
 
-The Send feedback button in Settings, About uses the address in the `feedback-to` line near the top of `index.html`. Anyone can read that address in the file. Leave it empty to hide the button.
+The app gets its text through a small server on Cloudflare, kept in the separate `quran-server` repository, which holds the Quran Foundation keys as Cloudflare secrets. No key belongs in this repository. If the server has a problem, the app uses the Quran Foundation's older service.
 
-Please don't add Hifz backups or the offline file to this repository.
+The Send feedback button in Settings, About uses the address in the `feedback-to` line near the top of `index.html`. The privacy page uses the same address. Anyone can read it in the files. Leave it empty to hide the button.
+
+Please don't add Hifz backups, or an offline file made with an earlier version, to this repository.
 
 Developed by Rao Abdur Rehman.

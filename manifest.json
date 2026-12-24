@@ -2,7 +2,7 @@
   "id": "./",
   "name": "My Quran App",
   "short_name": "My Quran App",
-  "description": "Read, listen to, search and memorise the Quran, with Urdu and English translations, tafsir and a tajwid guide.",
+  "description": "Read, listen to, search and memorise the Quran, with Urdu and English translations, tafsir and a tajwid guide. Also a step-by-step Namaz guide, prayer times, Qibla and nearby masjids.",
   "lang": "en",
   "start_url": "./",
   "scope": "./",
