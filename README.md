@@ -13,7 +13,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Recite:** checks your recitation on your own device. Treat its warnings as prompts, not verdicts
 - **Hifz:** a memorisation plan with daily revision, hands-free revision, a weak-word drill and warnings about similar ayahs
 - **Daily and duas:** Al-Kahf for Friday, Ayat al-Kursi and other passages people read often, the Rabbana duas and the sajdah ayahs
-- **Namaz:** how to pray, step by step, for the five prayers, witr and sunnah prayers, with the Arabic, how to say it, and English and Urdu meanings. Also rak'ahs, wudu, sajdah sahw and what breaks the prayer. Hanafi method, for men or women, alone or behind an imam
+- **Namaz:** how to pray, step by step, for the five daily prayers, Jumu'ah, witr and sunnah prayers, with the Arabic, how to say it, and English and Urdu meanings. Also rak'ahs, wudu, sajdah sahw and what breaks the prayer. Hanafi method, for men or women, alone or behind an imam
 - **Learn Arabic:** the 500 most common words of the Quran, 5 to 10 a day, with sound, meanings, real ayahs and spaced revision
 - **Prayer times and Qibla:** twelve methods, Hanafi or Shafi'i Asr, rules for short summer nights, a month timetable, and a Qibla compass that is calibrated before use, warns when it is unsteady and can be set by the sun. Today's times open from any section. No adhan or reminders
 - **Offline file:** Settings can make one HTML file with the text, translations and tafsirs, about 30 to 60 MB and without sound, for your own use. Please don't share it
