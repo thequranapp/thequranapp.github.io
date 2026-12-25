@@ -11,8 +11,8 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Listen:** lock screen and headphone controls, repeat a range, sleep timer, carry on to the next surah
 - **Keep:** saved ayahs with private notes and tags, copy or share an ayah as text or a picture, a khatm plan, a list of juz
 - **Search:** ask about a topic, by typing or by voice in English or Urdu, or find a word, every place it comes, and all words from the same Arabic root
-- **Recite:** checks your recitation on your own device and names a mistake within a few seconds. Recite a passage, your Hifz lesson, a whole surah or a Mushaf page, with the words hidden until you say them if you like. Tap a hidden word for a hint, carry on from where you stopped, and see how your mistakes change over time. Start anywhere and let the app find the place, or take a spot test on what you have memorised. After one visit online the checker also opens without internet. Treat its warnings as prompts, not verdicts
-- **Hifz:** a memorisation plan with daily revision, hands-free revision, a weak-word drill and warnings about similar ayahs
+- **Recite:** checks your recitation on your own device and names a mistake within a few seconds. Recite a passage, your Hifz lesson, a whole surah or a Mushaf page, with the words hidden until you say them if you like. Tap a hidden word for a hint, carry on from where you stopped, and see how your mistakes change over time. Start anywhere and let the app find the place, or take a spot test on what you have memorised. Replay each marked place in your own voice and the reciter's, and share a short written summary. After one visit online the checker also opens without internet. Treat its warnings as prompts, not verdicts
+- **Hifz:** a memorisation plan with daily revision, hands-free revision, a weak-word drill, warnings about similar ayahs, and a map of the 604 Mushaf pages that shows what is memorised, due or weak
 - **Daily and duas:** Al-Kahf for Friday, Ayat al-Kursi and other passages people read often, the Rabbana duas and the sajdah ayahs
 - **Adhkar:** 15 morning and evening adhkar with their source and grading, English and Urdu meanings, and a counter that starts again each day
 - **Names:** the 99 familiar names of Allah and 14 more from the Quran, and 21 names and titles of the Prophet ﷺ, each with its meaning, where it is found and its ayah
@@ -21,6 +21,8 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Learn Arabic:** the 500 most common words of the Quran, 5 to 10 a day, with sound, meanings, real ayahs and spaced revision
 - **Prayer times and Qibla:** twelve methods, Hanafi or Shafi'i Asr, rules for short summer nights, a month timetable, and a Qibla compass that is calibrated before use, warns when it is unsteady and can be set by the sun. Today's times open from any section. No adhan or reminders
 - **Masjids nearby:** a list of the nearest masjids with distance and directions, from OpenStreetMap, and a Google Maps search. The list is off until you turn it on
+- **Go anywhere:** one box for a surah, an ayah, a juz, a page or a section. On a computer, press `/`
+- **Storage:** see what the app keeps on the device, ask the browser to protect it, or clear the downloads without losing notes and progress
 - **Without internet:** surahs, translations and tafsirs you open stay on your device for up to a week. In Settings you can keep the whole Quran for longer, with word meanings, your chosen translations and tafsir, and search. That copy has no sound, and Mushaf page and the book still need the internet about once a week. It is checked for corrections every few days while the app is open and online, through the Quran Foundation's Content Sync service
 
 Short tips show what each button does the first time a section opens, then disappear. Settings can turn them off or show them again.
@@ -36,6 +38,8 @@ The words of the prayer outside the Quran were compared with hadith collections 
 The Indo-Pak text comes from the Quran Foundation. The letters and vowels of every ayah are compared with the checked Madinah text, and an ayah that differs is shown in Madinah script. Pause signs, sukun and maddah are not compared, because the two scripts write them differently. The list of the font's own symbols follows the open-source [Marifatul-Quran](https://github.com/mohsingdp-ai/Marifatul-Quran) project.
 
 The Arabic of the adhkar was checked on sunnah.com, and each one links to its report. The 99 names follow the list in Jami' at-Tirmidhi 3507, which is graded weak as a list, so each name shows where it is found.
+
+The app's Sources page lists how far each part is checked: exactly, compared, estimated or not yet reviewed by a scholar.
 
 The Namaz guide, adhkar, names, topic list, key ayahs and tajwid guide were written for this app and have not been reviewed by a scholar.
 
