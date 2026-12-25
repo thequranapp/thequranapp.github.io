@@ -11,7 +11,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Listen:** lock screen and headphone controls, repeat a range, sleep timer, carry on to the next surah
 - **Keep:** saved ayahs with private notes and tags, copy or share an ayah as text or a picture, a khatm plan, a list of juz
 - **Search:** ask about a topic, by typing or by voice in English or Urdu, or find a word, every place it comes, and all words from the same Arabic root
-- **Recite:** checks your recitation on your own device. Treat its warnings as prompts, not verdicts
+- **Recite:** checks your recitation on your own device and names a mistake within a few seconds. Recite a passage, your Hifz lesson, a whole surah or a Mushaf page, with the words hidden until you say them if you like. Tap a hidden word for a hint, carry on from where you stopped, and see how your mistakes change over time. Treat its warnings as prompts, not verdicts
 - **Hifz:** a memorisation plan with daily revision, hands-free revision, a weak-word drill and warnings about similar ayahs
 - **Daily and duas:** Al-Kahf for Friday, Ayat al-Kursi and other passages people read often, the Rabbana duas and the sajdah ayahs
 - **Adhkar:** 15 morning and evening adhkar with their source and grading, English and Urdu meanings, and a counter that starts again each day
@@ -21,7 +21,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Learn Arabic:** the 500 most common words of the Quran, 5 to 10 a day, with sound, meanings, real ayahs and spaced revision
 - **Prayer times and Qibla:** twelve methods, Hanafi or Shafi'i Asr, rules for short summer nights, a month timetable, and a Qibla compass that is calibrated before use, warns when it is unsteady and can be set by the sun. Today's times open from any section. No adhan or reminders
 - **Masjids nearby:** a list of the nearest masjids with distance and directions, from OpenStreetMap, and a Google Maps search. The list is off until you turn it on
-- **Without internet:** surahs, translations and tafsirs you open stay on your device for up to a week. In Settings you can keep the whole Quran for longer, with word meanings, your chosen translations and tafsir, and search. That copy is checked for corrections every few days while you are online, through the Quran Foundation's Content Sync service
+- **Without internet:** surahs, translations and tafsirs you open stay on your device for up to a week. In Settings you can keep the whole Quran for longer, with word meanings, your chosen translations and tafsir, and search. That copy has no sound, and Mushaf page and the book still need the internet about once a week. It is checked for corrections every few days while the app is open and online, through the Quran Foundation's Content Sync service
 
 Short tips show what each button does the first time a section opens, then disappear. Settings can turn them off or show them again.
 
@@ -47,7 +47,7 @@ Nearby masjids are © [OpenStreetMap contributors](https://www.openstreetmap.org
 
 The full [privacy policy and terms of use](https://thequranapp.github.io/privacy.html) are in `privacy.html`.
 
-No accounts, adverts or trackers. The app's server writes no log of its own, but Cloudflare, which runs it, handles your IP address as any web host does. Your exact location, saved ayahs, notes, the Hifz and khatm plans, Learn Arabic progress, typed searches and recitation stay on your device. A backup file you save holds your settings, saved ayahs, notes, Hifz, khatm and Learn Arabic progress, and your place for prayer times. If you turn on the list of nearby masjids, your place, rounded to about 1 km, is sent to a free map service: [Private.coffee](https://overpass.private.coffee/), or [ovp.dresel.systems](https://ovp.dresel.systems/en/) if it is busy. Google sees a masjid search or directions only when you tap a Google Maps button. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback opens your own email app with the app version, screen size and phone and browser type filled in, and nothing is sent until you send it.
+No accounts, adverts or trackers. The app's server writes no log of its own, but Cloudflare, which runs it, handles your IP address as any web host does. Your exact location, saved ayahs, notes, the Hifz and khatm plans, recent recitation sessions, Learn Arabic progress, typed searches and recitation stay on your device. A backup file you save holds your settings, saved ayahs, notes, Hifz, recitation, khatm and Learn Arabic progress, and your place for prayer times. If you turn on the list of nearby masjids, your place, rounded to about 1 km, is sent to a free map service: [Private.coffee](https://overpass.private.coffee/), or [ovp.dresel.systems](https://ovp.dresel.systems/en/) if it is busy. Google sees a masjid search or directions only when you tap a Google Maps button. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback opens your own email app with the app version, screen size and phone and browser type filled in, and nothing is sent until you send it.
 
 ## Files
 
