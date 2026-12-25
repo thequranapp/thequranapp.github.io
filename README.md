@@ -33,7 +33,7 @@ Arabic roots come from the [Quranic Arabic Corpus](https://corpus.quran.com) 0.4
 
 The words of the prayer outside the Quran were compared with hadith collections on sunnah.com, and the steps with published Hanafi guides. Each source is listed in the app under Namaz, Good to know.
 
-The Indo-Pak text comes from the Quran Foundation. Every ayah of it is compared with the checked Madinah text, letter by letter and vowel by vowel, and an ayah that differs is shown in Madinah script.
+The Indo-Pak text comes from the Quran Foundation. The letters and vowels of every ayah are compared with the checked Madinah text, and an ayah that differs is shown in Madinah script. Pause signs, sukun and maddah are not compared, because the two scripts write them differently. The list of the font's own symbols follows the open-source [Marifatul-Quran](https://github.com/mohsingdp-ai/Marifatul-Quran) project.
 
 The Arabic of the adhkar was checked on sunnah.com, and each one links to its report. The 99 names follow the list in Jami' at-Tirmidhi 3507, which is graded weak as a list, so each name shows where it is found.
 
@@ -47,7 +47,7 @@ Nearby masjids are © [OpenStreetMap contributors](https://www.openstreetmap.org
 
 The full [privacy policy and terms of use](https://thequranapp.github.io/privacy.html) are in `privacy.html`.
 
-No accounts, adverts or trackers. The app's server writes no log of its own, but Cloudflare, which runs it, handles your IP address as any web host does. Your exact location, saved ayahs, notes, the Hifz and khatm plans, recent recitation sessions, Learn Arabic progress, typed searches and recitation stay on your device. A backup file you save holds your settings, saved ayahs, notes, Hifz, recitation, khatm and Learn Arabic progress, and your place for prayer times. If you turn on the list of nearby masjids, your place, rounded to about 1 km, is sent to a free map service: [Private.coffee](https://overpass.private.coffee/), or [ovp.dresel.systems](https://ovp.dresel.systems/en/) if it is busy. Google sees a masjid search or directions only when you tap a Google Maps button. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback opens your own email app with the app version, screen size and phone and browser type filled in, and nothing is sent until you send it.
+No accounts, adverts or trackers. The app's server writes no log of its own, but Cloudflare, which runs it, handles your IP address as any web host does. Your exact location, saved ayahs, notes, the Hifz and khatm plans, recent recitation sessions, today's adhkar counts, Learn Arabic progress, typed searches and recitation stay on your device. A backup file you save holds your settings, saved ayahs, notes, Hifz, recitation, khatm and Learn Arabic progress, and your place for prayer times. If you turn on the list of nearby masjids, your place, rounded to about 1 km, is sent to a free map service: [Private.coffee](https://overpass.private.coffee/), or [ovp.dresel.systems](https://ovp.dresel.systems/en/) if it is busy. Google sees a masjid search or directions only when you tap a Google Maps button. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback opens your own email app with the app version, screen size and phone and browser type filled in, and nothing is sent until you send it.
 
 ## Files
 
