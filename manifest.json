@@ -14,7 +14,9 @@
     {"name": "Read", "url": "./#read", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}]},
     {"name": "Search", "url": "./#search", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}]},
     {"name": "Recite", "url": "./#recite", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}]},
-    {"name": "Hifz", "url": "./#hifz", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}]}
+    {"name": "Hifz", "url": "./#hifz", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}]},
+    {"name": "Prayer times", "url": "./#pray", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}]},
+    {"name": "Namaz", "url": "./#namaz", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}]}
   ],
   "icons": [
     {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
