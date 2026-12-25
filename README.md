@@ -12,7 +12,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Listen:** lock screen and headphone controls, repeat a range, sleep timer, carry on to the next surah
 - **Keep:** saved ayahs with private notes and tags, copy or share an ayah as text or a picture, a khatm plan, a list of juz
 - **Search:** ask about a topic, by typing or by voice in English or Urdu, or find a word, every place it comes, and all words from the same Arabic root
-- **Recite:** checks your recitation on your own device and names a mistake within a few seconds. Recite a passage, your Hifz lesson, a whole surah or a Mushaf page, with the words hidden until you say them if you like. If you jump over a whole ayah you are told once. The ta'awwudh and bismillah are shown before each passage and aren't checked. If you prefer not to be distracted, all the feedback can wait until you stop. Tap a hidden word for a hint, carry on from where you stopped, and see how your mistakes change over time. Start anywhere and let the app find the place, or take a spot test on what you have memorised. Replay each marked place in your own voice and the reciter's, and share a short written summary. After one visit online the checker also opens without internet. Treat its warnings as prompts, not verdicts
+- **Recite:** checks your recitation on your own device and names a mistake within a few seconds. Recite a passage, your Hifz lesson, a whole surah or a Mushaf page, with the words hidden until you say them if you like. If you jump over a whole ayah you are told once, even a short one when the timing shows it can't have been recited. The ta'awwudh and bismillah are shown before each passage and aren't checked. If you prefer not to be distracted, all the feedback can wait until you stop. Tap a hidden word for a hint, carry on from where you stopped, and see how your mistakes change over time. Start anywhere and let the app find the place, or take a spot test on what you have memorised. Replay each marked place in your own voice and the reciter's, and share a short written summary. After one visit online the checker also opens without internet. Treat its warnings as prompts, not verdicts
 - **Hifz:** a memorisation plan with daily revision, hands-free revision, a weak-word drill, warnings about similar ayahs, talqeen (the reciter says a few words and waits for you to repeat them, then you recite the whole ayah, and the microphone can check it if you turn that on), and a map of the 604 Mushaf pages that shows what is memorised, due or weak
 - **Daily and duas:** Al-Kahf for Friday, Ayat al-Kursi and other passages people read often, the Rabbana duas and the sajdah ayahs
 - **Adhkar:** 15 morning and evening adhkar with their source and grading, English and Urdu meanings, and a counter that starts again each day
@@ -65,7 +65,7 @@ No accounts, adverts or trackers. The app's server writes no log of its own, but
 | File | Purpose |
 |---|---|
 | `index.html` | The whole app |
-| `manifest.json`, `sw.js`, `icon-*.png`, `apple-touch-icon.png` | Let it be installed and opened without internet. Surahs opened in the past week, or the whole Quran if you chose to keep it, are available without internet |
+| `manifest.json`, `sw.js`, `icon-*.png` | Let it be installed and opened without internet. Surahs opened in the past week, or the whole Quran if you chose to keep it, are available without internet |
 | `share.jpg` | The picture shown when someone shares the link |
 | `privacy.html` | Privacy policy and terms of use |
 
