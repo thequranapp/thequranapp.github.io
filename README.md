@@ -14,6 +14,9 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Recite:** checks your recitation on your own device. Treat its warnings as prompts, not verdicts
 - **Hifz:** a memorisation plan with daily revision, hands-free revision, a weak-word drill and warnings about similar ayahs
 - **Daily and duas:** Al-Kahf for Friday, Ayat al-Kursi and other passages people read often, the Rabbana duas and the sajdah ayahs
+- **Adhkar:** 15 morning and evening adhkar with their source and grading, English and Urdu meanings, and a counter that starts again each day
+- **Names:** the 99 familiar names of Allah and 14 more from the Quran, and 21 names and titles of the Prophet ﷺ, each with its meaning, where it is found and its ayah
+- **Indo-Pak script:** a choice in Settings for the reading views, without tajwid colours. Mushaf page and the book stay in Madinah script
 - **Namaz:** how to pray, step by step, for the five daily prayers, Jumu'ah, witr and sunnah prayers, with the Arabic, how to say it, and English and Urdu meanings. Also rak'ahs, wudu, sajdah sahw and what breaks the prayer. Hanafi method, for men or women, alone or behind an imam
 - **Learn Arabic:** the 500 most common words of the Quran, 5 to 10 a day, with sound, meanings, real ayahs and spaced revision
 - **Prayer times and Qibla:** twelve methods, Hanafi or Shafi'i Asr, rules for short summer nights, a month timetable, and a Qibla compass that is calibrated before use, warns when it is unsteady and can be set by the sun. Today's times open from any section. No adhan or reminders
@@ -30,7 +33,11 @@ Arabic roots come from the [Quranic Arabic Corpus](https://corpus.quran.com) 0.4
 
 The words of the prayer outside the Quran were compared with hadith collections on sunnah.com, and the steps with published Hanafi guides. Each source is listed in the app under Namaz, Good to know.
 
-The Namaz guide, topic list, key ayahs and tajwid guide were written for this app and have not been reviewed by a scholar.
+The Indo-Pak text comes from the Quran Foundation. Every ayah of it is compared with the checked Madinah text, letter by letter and vowel by vowel, and an ayah that differs is shown in Madinah script.
+
+The Arabic of the adhkar was checked on sunnah.com, and each one links to its report. The 99 names follow the list in Jami' at-Tirmidhi 3507, which is graded weak as a list, so each name shows where it is found.
+
+The Namaz guide, adhkar, names, topic list, key ayahs and tajwid guide were written for this app and have not been reviewed by a scholar.
 
 Prayer times are worked out on the device from the sun's position. Follow your mosque if its times differ. Magnetic north is corrected with the World Magnetic Model 2025 (NOAA and the British Geological Survey, public domain).
 
