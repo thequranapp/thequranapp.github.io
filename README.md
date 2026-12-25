@@ -1,6 +1,6 @@
 # My Quran App
 
-A web app for reading, searching, reciting and memorising the Quran. It works in the browser and can be installed on Android. It can also be added to the Home Screen on iPhone and iPad (Safari, Share, Add to Home Screen) and installed on a computer in Chrome or Edge, though it has only been tested on Android.
+A web app for reading, searching, reciting and memorising the Quran. It works in the browser and can be installed on Android. It can also be added to the Home Screen on iPhone and iPad (Safari, Share, Add to Home Screen) and installed on a computer in Chrome or Edge, though it has only been tested on a real phone with Android. The same file serves every device. On iPhone and iPad it shows its own steps and messages, and it needs iOS 16.4 or later for the recitation checker.
 
 **Open it:** https://thequranapp.github.io/
 
@@ -12,7 +12,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Listen:** lock screen and headphone controls, repeat a range, sleep timer, carry on to the next surah
 - **Keep:** saved ayahs with private notes and tags, copy or share an ayah as text or a picture, a khatm plan, a list of juz
 - **Search:** ask about a topic, by typing or by voice in English or Urdu, or find a word, every place it comes, and all words from the same Arabic root
-- **Recite:** checks your recitation on your own device and names a mistake within a few seconds. Recite a passage, your Hifz lesson, a whole surah or a Mushaf page, with the words hidden until you say them if you like. If you jump over a whole ayah you are told once. Tap a hidden word for a hint, carry on from where you stopped, and see how your mistakes change over time. Start anywhere and let the app find the place, or take a spot test on what you have memorised. Replay each marked place in your own voice and the reciter's, and share a short written summary. After one visit online the checker also opens without internet. Treat its warnings as prompts, not verdicts
+- **Recite:** checks your recitation on your own device and names a mistake within a few seconds. Recite a passage, your Hifz lesson, a whole surah or a Mushaf page, with the words hidden until you say them if you like. If you jump over a whole ayah you are told once. The ta'awwudh and bismillah are shown before each passage and aren't checked. If you prefer not to be distracted, all the feedback can wait until you stop. Tap a hidden word for a hint, carry on from where you stopped, and see how your mistakes change over time. Start anywhere and let the app find the place, or take a spot test on what you have memorised. Replay each marked place in your own voice and the reciter's, and share a short written summary. After one visit online the checker also opens without internet. Treat its warnings as prompts, not verdicts
 - **Hifz:** a memorisation plan with daily revision, hands-free revision, a weak-word drill, warnings about similar ayahs, talqeen (the reciter says a few words and waits for you to repeat them, then you recite the whole ayah, and the microphone can check it if you turn that on), and a map of the 604 Mushaf pages that shows what is memorised, due or weak
 - **Daily and duas:** Al-Kahf for Friday, Ayat al-Kursi and other passages people read often, the Rabbana duas and the sajdah ayahs
 - **Adhkar:** 15 morning and evening adhkar with their source and grading, English and Urdu meanings, and a counter that starts again each day
@@ -48,7 +48,7 @@ The Arabic of the adhkar was checked on sunnah.com, and each one links to its re
 
 The app's Sources page lists how far each part is checked: exactly, compared, estimated, as supplied, or not yet reviewed by a scholar.
 
-The Namaz guide, adhkar, names, topic list, key ayahs and tajwid guide were written for this app and have not been reviewed by a scholar.
+The Namaz guide, adhkar, daily passages, names, topic list, key ayahs and tajwid guide were written for this app and have not been reviewed by a scholar.
 
 Prayer times are worked out on the device from the sun's position. Follow your mosque if its times differ. Magnetic north is corrected with the World Magnetic Model 2025 (NOAA and the British Geological Survey, public domain).
 
@@ -58,14 +58,14 @@ Nearby masjids are © [OpenStreetMap contributors](https://www.openstreetmap.org
 
 The full [privacy policy and terms of use](https://thequranapp.github.io/privacy.html) are in `privacy.html`.
 
-No accounts, adverts or trackers. The app's server writes no log of its own, but Cloudflare, which runs it, handles your IP address as any web host does. Your exact location, saved ayahs, notes, the Hifz and khatm plans, recent recitation sessions, today's adhkar counts, Learn Arabic progress, prayer ticks, your name, typed searches and recitation stay on your device. The companies that deliver the text, sound, fonts and downloads are listed in the privacy policy. A backup file you save holds your settings, saved ayahs, notes, Hifz, recitation, khatm and Learn Arabic progress, prayer ticks, your name, and your place for prayer times. Today's adhkar counts are not in it. If you turn on the list of nearby masjids, your place, rounded to about 1 km, is sent to a free map service: [Private.coffee](https://overpass.private.coffee/), or [ovp.dresel.systems](https://ovp.dresel.systems/en/) if it is busy. Google sees a masjid search or directions only when you tap a Google Maps button. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback opens your own email app with the app version, screen size and phone and browser type filled in, and nothing is sent until you send it.
+No accounts, adverts or trackers. The app's server writes no log of its own, but Cloudflare, which runs it, handles your IP address as any web host does. Your exact location, saved ayahs, notes, the Hifz and khatm plans, recent recitation sessions, today's adhkar counts, Learn Arabic progress, prayer ticks, your name, typed searches and recitation stay on your device. The companies that deliver the text, sound, fonts and downloads are listed in the privacy policy. A backup file you save holds your settings, saved ayahs, notes, Hifz, recitation, khatm and Learn Arabic progress, prayer ticks, your name, and your place for prayer times. Downloads, the choice to keep the whole Quran, saved sound, closer reading and the nearby masjids switch are not in it, and neither are today's adhkar counts. If you turn on the list of nearby masjids, your place, rounded to about 1 km, is sent to a free map service: [Private.coffee](https://overpass.private.coffee/), or [ovp.dresel.systems](https://ovp.dresel.systems/en/) if it is busy. Google sees a masjid search or directions only when you tap a Google Maps button. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback opens your own email app with the app version, screen size and phone and browser type filled in, and nothing is sent until you send it.
 
 ## Files
 
 | File | Purpose |
 |---|---|
 | `index.html` | The whole app |
-| `manifest.json`, `sw.js`, `icon-*.png` | Let it be installed and opened without internet. Surahs opened in the past week, or the whole Quran if you chose to keep it, are available without internet |
+| `manifest.json`, `sw.js`, `icon-*.png`, `apple-touch-icon.png` | Let it be installed and opened without internet. Surahs opened in the past week, or the whole Quran if you chose to keep it, are available without internet |
 | `share.jpg` | The picture shown when someone shares the link |
 | `privacy.html` | Privacy policy and terms of use |
 
