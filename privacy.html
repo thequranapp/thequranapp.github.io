@@ -32,7 +32,9 @@ body{margin:0;background:var(--b);color:var(--t);font:17px/1.6 system-ui,sans-se
 <li><strong>Voice search:</strong> uses your browser's speech recognition, which usually sends the recording to the browser's maker, such as Google or Apple.</li>
 <li><strong>Location, microphone and compass:</strong> your browser or phone may ask you first, and you can take the permission back in its settings.</li>
 <li><strong>Sharing:</strong> when you tap a share button, your phone passes what you chose to the app you pick. That can be an ayah, the address of this app, or a written summary of a recitation: the date, the passage, each marked word with the kind of mistake, and any ayahs that were missed. The summary holds no recording and no name.</li>
+<li><strong>Recite Together (private test):</strong> a voice call between two people. Only someone with the test password can start one, and only one person with its code can join. The app sends live voice and what is needed to connect the two phones, and nothing else you do in the app. The voice is encrypted between the two phones, passes through Cloudflare's relay, which can't listen to it, and is never recorded. The relay means neither person is shown the other's IP address, but Cloudflare handles both. For each call the app's server keeps two random numbers and a closing time, and deletes them when the call ends, or after about half an hour at most. It also counts how many calls were started that day, without knowing whose they were. The test password and the minutes you have used today are kept on your device and are not in the backup file. Marks you make on the page stay on your device.</li>
 <li><strong>Prayer check-in:</strong> off until you turn it on. The app keeps the last 400 days you marked, unless you delete them in Settings. They are never sent anywhere.</li>
+<li><strong>Qada ledger:</strong> off until you turn it on. It keeps missed, made up and exempt prayers with their dates for about 400 days. A prayer still missed after that is kept only as a number. Turning the ledger off keeps its record. "Delete my prayer ticks and qada record" in Settings deletes all of it. It is never sent anywhere.</li>
 <li><strong>Send feedback:</strong> opens your own email app. Nothing is sent until you send it. The email shows your address, the app version, your screen size and your phone and browser type, which you can delete first.</li>
 </ul>
 <h2>What your information is not used for</h2>
@@ -51,7 +53,7 @@ body{margin:0;background:var(--b);color:var(--t);font:17px/1.6 system-ui,sans-se
 <h2>Security</h2>
 <p>All connections are encrypted (HTTPS). The keys that let the server fetch text are stored as secrets on Cloudflare and are not in the app.</p>
 <h2>Children</h2>
-<p>The app has no accounts and doesn't knowingly collect information from children. Parents may wish to help younger children with voice search, location and email.</p>
+<p>The app has no accounts and doesn't knowingly collect information from children. In Recite Together, anyone under 18 should have a parent or guardian with them. Parents may wish to help younger children with voice search, location and email.</p>
 <h2>Other countries</h2>
 <p>Some of the companies above work outside the United Kingdom, including in the United States, so technical information such as your IP address may be handled there under their own safeguards.</p>
 <h2>Your rights</h2>
@@ -68,7 +70,7 @@ body{margin:0;background:var(--b);color:var(--t);font:17px/1.6 system-ui,sans-se
 <li><strong>The Quran text:</strong> please treat it with respect. Don't change it, present it out of context or use it to mislead.</li>
 <li><strong>Content that belongs to others:</strong> translations, tafsirs, recordings, fonts and word lists belong to their authors, publishers and reciters. Quran Foundation content is supplied under <a href="https://api-docs.quran.foundation/legal/developer-terms/" rel="noopener noreferrer">its developer terms</a>. Don't copy it in bulk, sell it, or pass it on as a file or data service. Credits are in the app under Settings, Sources.</li>
 <li><strong>The app's server:</strong> it is only for My Quran App. Don't use it for anything else or try to overload it.</li>
-<li><strong>Not a religious authority:</strong> the Namaz guide, adhkar, daily passages, names, topic list and tajwid guide were written for this app and have not been reviewed by a scholar. For rulings, ask a qualified scholar. The recitation checker can be wrong, so learn with a teacher.</li>
+<li><strong>Not a religious authority:</strong> the Namaz guide, adhkar, daily passages, names, topic list, tajwid guide and qada ledger were written for this app and have not been reviewed by a scholar. For rulings, ask a qualified scholar. The recitation checker can be wrong, so learn with a teacher.</li>
 <li><strong>Prayer times, Qibla and masjids:</strong> these are aids. Follow your local mosque if its times differ, and check a masjid's details before you travel.</li>
 <li><strong>No promise that it is always available or free of mistakes:</strong> the app is provided as it is. Please report mistakes so they can be fixed. Nothing here limits rights that the law gives you.</li>
 <li><strong>Changes:</strong> the app and these terms may change. The date above will show when.</li>
