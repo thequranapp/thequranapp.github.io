@@ -82,6 +82,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.0.5.2027 | 29 December 2026 | Changed: the welcome page shows the name and the verse in the same Quran font and text as the Read page, fetched from the Quran Foundation, with the earlier lettering if it cannot be reached; returning visitors can scroll for the tour. Added: Open the app on the first screen on laptops. |
 | 1.0.4.2027 | 29 December 2026 | Fixed: on the welcome page, the vowel marks on the large name now sit near their letters, and the laptop layout is balanced, including where the 3D name cannot be drawn. Changed: the terms name Qayyima in the copyright line, and the privacy email has a new subject. |\n| 1.0.3.2027 | 29 December 2026 | Fixed: the address in the privacy policy, and larger menu buttons on laptops. Changed: the welcome page no longer calls Google Fonts and names the main address for search engines. Removed: the offer to restore from My Quran App. Work saved at the old address does not move by itself; a backup file can still be restored in Settings. |
 | 1.0.2.2027 | 29 December 2026 | New welcome page of four screens, with one tap for returning visitors, and a Settings switch to turn it off. New copyright line. |
 | 1.0.1.2027 | 29 December 2026 | Added: a layout for laptops, with one menu down the side on every page, and better use of the width on tablets. The surah list now shows only beside Read. No change on phones, or to the Quran text |
