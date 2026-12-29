@@ -81,7 +81,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
-| 1.0.0.2027 | 29 December 2026 | Added: a layout for laptops, with one menu down the side on every page, and better use of the width on tablets. The surah list now shows only beside Read. No change on phones, or to the Quran text |
+| 1.0.1.2027 | 29 December 2026 | Added: a layout for laptops, with one menu down the side on every page, and better use of the width on tablets. The surah list now shows only beside Read. No change on phones, or to the Quran text |
 | 6.1.0 | 29 December 2026 | Added: the bismillah aloud when the app opens, off unless you turn it on. Fixed: Hijri dates repeated or left out in the months around a Ramadan or Eid that was moved, and very large pictures in more formats. No change to the Quran text |
 | 6.0.0 | 29 December 2026 | Public launch, with Learn Together in private testing. Added: a daily total of openings, and a copyright note. Fixed: when the screenshot button appears, very large pictures, the page behind the opening screen, a note on when the Hijri date changes, 30 Sha'ban shown twice when Ramadan is set to begin a day later, and feedback sent twice. No change to the Quran text |
 
