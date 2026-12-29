@@ -1,8 +1,8 @@
 /* Lets the installed app open without internet. The newest version is always tried first. */
-const C = "quran-app-7", F = "quran-fonts-2", LIB = "quran-lib-2", REC = "quran-rec-1";
-const SHELL = ["./", "manifest.json", "icon-192.png"];
+const C = "quran-app-8", F = "quran-fonts-2", LIB = "quran-lib-2", REC = "quran-rec-1";
+const SHELL = ["./", "manifest.json", "icon-192.png", "space.jpg"];
 self.addEventListener("install", e => e.waitUntil(
-  caches.open(C).then(c => c.addAll(SHELL.map(u => new Request(u, {cache: "reload"})))).then(() => caches.open(C)).then(c => c.add("privacy.html").catch(() => {})).then(() => self.skipWaiting())));
+  caches.open(C).then(c => c.addAll(SHELL.map(u => new Request(u, {cache: "reload"})))).then(() => caches.open(C)).then(c => c.add("privacy.html").catch(() => {})).then(() => caches.open(C)).then(c => c.add("welcome.html").catch(() => {})).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(
   caches.keys().then(k => Promise.all(k.filter(x => x.startsWith("quran-") && x !== C && x !== F && x !== LIB && x !== REC).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 async function page(e, at = "./") {
@@ -34,6 +34,7 @@ self.addEventListener("fetch", e => {
     const home = new URL("./", self.location).pathname;
     if (u.origin === location.origin && (u.pathname === home || u.pathname === home + "index.html")) e.respondWith(page(e));
     else if (u.origin === location.origin && u.pathname === home + "privacy.html") e.respondWith(page(e, "privacy.html"));
+    else if (u.origin === location.origin && u.pathname === home + "welcome.html") e.respondWith(page(e, "welcome.html"));
   } else if (u.host === "fonts.googleapis.com" || u.host === "fonts.gstatic.com") e.respondWith(font(e));
   else if (u.host === "cdn.jsdelivr.net" && u.pathname.startsWith("/npm/@huggingface/transformers@")) e.respondWith(font(e, LIB));
   /* the recitation checker's program files, at fixed versions. The page still compares each one with its fingerprint */

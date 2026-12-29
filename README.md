@@ -1,8 +1,8 @@
-# My Quran App
+# Qayyima
 
 A web app for reading, searching, reciting and memorising the Quran. It works in the browser and can be installed on Android. It can also be added to the Home Screen on iPhone and iPad (Safari, Share, Add to Home Screen) and installed on a computer in Chrome or Edge, though it has only been tested on a real phone with Android. The same file serves every device. On iPhone and iPad it shows its own steps and messages, and it needs iOS 16.4 or later for the recitation checker.
 
-**Open it:** https://thequranapp.github.io/
+**Open it:** https://qayyima.co.uk/
 
 ## What it does
 
@@ -45,13 +45,13 @@ Share the app freely as sadaqah jariyah, in sha Allah. You don't need the develo
 
 ## Copyright
 
-© 2026 Rao Abdur Rehman for the app's own code, design, icon and written guides. All rights reserved. You are free to use the app and to share its address, https://thequranapp.github.io/, which is its only official address. Please don't publish a copy, changed or not, under another name or address without written permission.
+© 2026 Rao Abdur Rehman for the app's own code, design, icon and written guides. All rights reserved. You are free to use the app and to share its address, https://qayyima.co.uk/, which is its only official address. Please don't publish a copy, changed or not, under another name or address without written permission.
 
 This doesn't cover the Quran text, translations, tafsir, recordings, fonts, word lists, program files or anything else that belongs to others. Those keep their own terms, and the bismillah calligraphy is in the public domain.
 
 ## Text and sources
 
-The Arabic is the King Fahd Complex text in the reading of Hafs from Asim, supplied by the Quran Foundation, which runs Quran.com. My Quran App is independent and is not an official Quran Foundation app. Each surah, and the copy used for search results, is checked against a stored fingerprint before it is shown. Full credits are in the app under Settings, Sources.
+The Arabic is the King Fahd Complex text in the reading of Hafs from Asim, supplied by the Quran Foundation, which runs Quran.com. Qayyima is independent and is not an official Quran Foundation app. Each surah, and the copy used for search results, is checked against a stored fingerprint before it is shown. Full credits are in the app under Settings, Sources.
 
 Arabic roots come from the [Quranic Arabic Corpus](https://corpus.quran.com) 0.4, copyright 2011 Kais Dukes, GNU General Public License, downloaded unchanged from jsDelivr when first used. The Learn Arabic word list is counted from the same file, on your device.
 
@@ -71,7 +71,7 @@ Nearby masjids are © [OpenStreetMap contributors](https://www.openstreetmap.org
 
 ## Privacy
 
-The full [privacy policy and terms of use](https://thequranapp.github.io/privacy.html) are in `privacy.html`.
+The full [privacy policy and terms of use](https://qayyima.co.uk/privacy.html) are in `privacy.html`.
 
 No accounts, adverts or trackers. The app counts how many times it is opened each day: an empty request adds one to that day's total on the app's own server, which keeps only the day and the total, for about 13 months. The app's server writes no log of its own, but Cloudflare, which runs it, handles your IP address as any web host does. Your exact location, saved ayahs, notes, the Hifz and khatm plans, recent recitation sessions, today's adhkar counts, tasbeeh counts, Learn Arabic progress, prayer ticks, qada ledger, fasts, your name, typed searches and recitation stay on your device. The exceptions are what you choose to send with Send feedback, described below, and Learn Together: your live voice goes to the other person through Cloudflare's relay, encrypted and never recorded, and the app's server keeps two random numbers and the call's times until it ends, plus totals of calls and minutes with nobody's name. After a wrong test password it keeps a coded fingerprint of the internet address for about 10 minutes, and after a call is started without a password for about an hour. You send the invitation, with its one-time code, through an app you choose. The companies that deliver the text, sound, fonts and downloads are listed in the privacy policy. A backup file you save holds your settings, saved ayahs, notes, Hifz, recitation, khatm and Learn Arabic progress, prayer ticks, qada ledger, fasts and any Ramadan dates you chose, tasbeeh counts, the place you had reached in your reading, your name, and your place for prayer times. Downloads, the choice to keep the whole Quran, saved sound, closer reading and the nearby masjids switch are not in it, and neither are today's adhkar counts. If you turn on the list of nearby masjids, your place, rounded to about 1 km, is sent to a free map service: [Private.coffee](https://overpass.private.coffee/), or [ovp.dresel.systems](https://ovp.dresel.systems/en/) if it is busy. Google sees a masjid search or directions only when you tap a Google Maps button. Voice search uses the browser's own speech recognition, which usually sends the recording to the browser's maker, such as Google. Send feedback is a form that asks for no name or email. The app's server keeps the message, a screenshot if one was added, the day and the app's version for up to 90 days, and a coded fingerprint of the internet address, kept apart from the message, for about an hour. Email is offered for people who want a reply.
 
@@ -81,7 +81,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
-| 6.2.0 | 29 December 2026 | Added: a layout for laptops, with one menu down the side on every page, and better use of the width on tablets. The surah list now shows only beside Read. No change on phones, or to the Quran text |
+| 1.0.0.2027 | 29 December 2026 | Added: a layout for laptops, with one menu down the side on every page, and better use of the width on tablets. The surah list now shows only beside Read. No change on phones, or to the Quran text |
 | 6.1.0 | 29 December 2026 | Added: the bismillah aloud when the app opens, off unless you turn it on. Fixed: Hijri dates repeated or left out in the months around a Ramadan or Eid that was moved, and very large pictures in more formats. No change to the Quran text |
 | 6.0.0 | 29 December 2026 | Public launch, with Learn Together in private testing. Added: a daily total of openings, and a copyright note. Fixed: when the screenshot button appears, very large pictures, the page behind the opening screen, a note on when the Hijri date changes, 30 Sha'ban shown twice when Ramadan is set to begin a day later, and feedback sent twice. No change to the Quran text |
 
