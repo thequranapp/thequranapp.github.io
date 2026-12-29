@@ -82,6 +82,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.0.3.2027 | 29 December 2026 | Fixed: the address in the privacy policy, and larger menu buttons on laptops. Changed: the welcome page no longer calls Google Fonts and names the main address for search engines. Removed: the offer to restore from My Quran App. Work saved at the old address does not move by itself; a backup file can still be restored in Settings. |
 | 1.0.2.2027 | 29 December 2026 | New welcome page of four screens, with one tap for returning visitors, and a Settings switch to turn it off. New copyright line. |
 | 1.0.1.2027 | 29 December 2026 | Added: a layout for laptops, with one menu down the side on every page, and better use of the width on tablets. The surah list now shows only beside Read. No change on phones, or to the Quran text |
 | 6.1.0 | 29 December 2026 | Added: the bismillah aloud when the app opens, off unless you turn it on. Fixed: Hijri dates repeated or left out in the months around a Ramadan or Eid that was moved, and very large pictures in more formats. No change to the Quran text |
