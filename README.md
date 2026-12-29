@@ -14,6 +14,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Search:** ask about a topic, by typing or by voice in English or Urdu, or find a word, every place it comes, and all words from the same Arabic root
 - **Recite:** checks your recitation on your own device and names a mistake within a few seconds. Recite a passage, your Hifz lesson, a whole surah or a Mushaf page, with the words hidden until you say them if you like. If you jump over a whole ayah you are told once, even a short one when the timing shows it can't have been recited. The ta'awwudh and bismillah are shown before each passage and aren't checked. If you prefer not to be distracted, all the feedback can wait until you stop. Tap a hidden word for a hint, carry on from where you stopped, and see how your mistakes change over time. Start anywhere and let the app find the place, or take a spot test on what you have memorised. Replay each marked place in your own voice and the reciter's, and share a short written summary. After one visit online the checker also opens without internet. Treat its warnings as prompts, not verdicts
 - **Hifz:** a memorisation plan with daily revision, hands-free revision, a weak-word drill, warnings about similar ayahs, talqeen (the reciter says a few words and waits for you to repeat them, then you recite the whole ayah, and the microphone can check it if you turn that on), and a map of the 604 Mushaf pages that shows what is memorised, due or weak
+- **Welcome page:** on each visit to qayyima.co.uk. First-time visitors scroll through four screens; after that one tap opens the app. It can be turned off in Settings
 - **Opening screen:** an illuminated flower opens around the book, the bismillah appears from right to left and a gold line follows the app getting ready. It takes about two seconds, a tap skips it, and it stays still if movement is turned off on the device. Direct links go straight to their page
 - **Getting around:** a bar at the bottom with Home, Read, Prayer, Duas and More. The layout follows the width of the window by itself: on a laptop the bar becomes a menu down the side with every section in it, the pages are wider, and the surahs are listed beside Read. A line on the opening page offers what suits the time of day
 - **Daily and duas:** Al-Kahf for Friday, Ayat al-Kursi and other passages people read often, the Rabbana duas and the sajdah ayahs
@@ -45,7 +46,7 @@ Share the app freely as sadaqah jariyah, in sha Allah. You don't need the develo
 
 ## Copyright
 
-© 2026 Rao Abdur Rehman for the app's own code, design, icon and written guides. All rights reserved. You are free to use the app and to share its address, https://qayyima.co.uk/, which is its only official address. Please don't publish a copy, changed or not, under another name or address without written permission.
+© 2027 Qayyima for the app's own code, design, icon and written guides. All rights reserved. You are free to use the app and to share its address, https://qayyima.co.uk/, which is its only official address. Please don't publish a copy, changed or not, under another name or address without written permission.
 
 This doesn't cover the Quran text, translations, tafsir, recordings, fonts, word lists, program files or anything else that belongs to others. Those keep their own terms, and the bismillah calligraphy is in the public domain.
 
@@ -81,6 +82,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.0.2.2027 | 29 December 2026 | New welcome page of four screens, with one tap for returning visitors, and a Settings switch to turn it off. New copyright line. |
 | 1.0.1.2027 | 29 December 2026 | Added: a layout for laptops, with one menu down the side on every page, and better use of the width on tablets. The surah list now shows only beside Read. No change on phones, or to the Quran text |
 | 6.1.0 | 29 December 2026 | Added: the bismillah aloud when the app opens, off unless you turn it on. Fixed: Hijri dates repeated or left out in the months around a Ramadan or Eid that was moved, and very large pictures in more formats. No change to the Quran text |
 | 6.0.0 | 29 December 2026 | Public launch, with Learn Together in private testing. Added: a daily total of openings, and a copyright note. Fixed: when the screenshot button appears, very large pictures, the page behind the opening screen, a note on when the Hijri date changes, 30 Sha'ban shown twice when Ramadan is set to begin a day later, and feedback sent twice. No change to the Quran text |
