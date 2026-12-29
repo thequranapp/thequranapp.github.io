@@ -31,6 +31,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Qada ledger:** a prayer whose time ends without a tick is kept with its date, to mark as made up or exempt. Older missed prayers can be entered as numbers, with Witr if you want it. Off until you turn it on, kept on your device, with no scores or reminders
 - **Learn Together:** the developer opens and closes it from the server, so it may be open to everyone, open only to testers, or closed. A live voice call between two people who know each other, joined with a one-time code and let in by the person who started, with topics beside it: the Quran page, translation and tafsir, a quiz on common Arabic words, Namaz, and duas and adhkar. Each phone opens them by itself, and nothing but the two voices is sent. The same header (Back, Home, Prayer) and the same call bar (time left, Speaker, Mute, End) are on every page, and the call goes on while you use the rest of the app. The microphone rests while a recitation plays. Each person can mark words, draw with a pen, hide the words and write notes on their own phone, and share a picture of the marked page or a short summary afterwards through another app. Only voice is sent, through an encrypted relay, and nothing is recorded. Calls are limited to 30 minutes a day on each phone so that the app stays free
 - **A personal greeting:** add your name and the opening page greets you with it
+- **Bismillah aloud:** if you turn it on in Settings, the app opens with the bismillah in your chosen reciter's voice. Any tap stops it. Browsers allow this mainly when the app is on the Home Screen, and an iPhone may stay silent
 - **Masjids nearby:** a list of the nearest masjids with distance and directions, from OpenStreetMap, and a Google Maps search. The list is off until you turn it on
 - **Go anywhere:** one box for a surah, an ayah, a juz, a page or a section. On a computer, press `/`
 - **Storage:** see what the app keeps on the device, ask the browser to protect it, or clear the downloads without losing notes and progress
@@ -80,6 +81,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 6.1.0 | 29 December 2026 | Added: the bismillah aloud when the app opens, off unless you turn it on. Fixed: Hijri dates repeated or left out in the months around a Ramadan or Eid that was moved, and very large pictures in more formats. No change to the Quran text |
 | 6.0.0 | 29 December 2026 | Public launch, with Learn Together in private testing. Added: a daily total of openings, and a copyright note. Fixed: when the screenshot button appears, very large pictures, the page behind the opening screen, a note on when the Hijri date changes, 30 Sha'ban shown twice when Ramadan is set to begin a day later, and feedback sent twice. No change to the Quran text |
 
 ## Files
