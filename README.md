@@ -82,6 +82,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.2.1.2027 | 1 January 2027 | Changed: the opening tour now shows An-Nisa 4:174 in the mushaf and Sad 38:29 in Learn Together, both recited when the sound is on, and ends with a mushaf whose light opens into the app. No change to the reader or its Quran text |
 | 1.2.0.2027 | 1 January 2027 | Added: when you stop reciting, the beginning of the passage is checked a second time, so mistakes in the first words after the ta'awwudh and bismillah are found more often. No change to the Quran text |
 | 1.1.7.2027 | 1 January 2027 | Added: the results say when the beginning of a passage could not be followed and so was not checked, and those words are not marked as recited. Removed: the larger voice file, which was no better in tests. No change to the Quran text |
 | 1.1.6.2027 | 1 January 2027 | Fixed: a mistake in the first words of a passage could be left out. Changed: the checker starts with words only and the smaller voice file, tajwid checking is a choice marked experimental, and the results say that they are prompts, not verdicts. No change to the Quran text |
