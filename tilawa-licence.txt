@@ -1,0 +1,45 @@
+THE RECITATION CHECKER
+
+Qayyima's recitation checker is Tilawa 2.5.1 (https://github.com/yazinsai/tilawa).
+Two of its voice files are kept with this app, unchanged:
+
+  tilawa-v3-lite-c16-l256-int8-1.onnx
+  tilawa-v5-word-microscope-int8-1.onnx
+
+Their makers did not make this app and do not support this copy.
+
+MIT License
+
+Copyright (c) 2026 yazinsai
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+RECORDINGS THE VOICE FILES WERE TRAINED ON, AS CREDITED BY THEIR MAKERS
+
+  tarteel-ai/tlog, by Tarteel: CC BY 4.0
+  Salama1429/tarteel-ai-everyayah-Quran, azizbekphd/ikhlas_recitations,
+  obadx/muaalem-annotated-v3, obadx/qdat,
+  sobolev210/quran-recitation-errors: MIT
+  fawazahmed0/quran-audio: CC0 1.0
+  rabah2026/Quran-Ayah-Corpus, zaibihassan/Quranic-Recitation-Data: Apache 2.0
+  Recordings given with consent on tilawa.dev (not redistributed)
+
+The model design and export tools come from k2-fsa/icefall (Apache 2.0).
+The reference text is built from the Tanzil Quran text (https://tanzil.net)
+with obadx/quran-transcript (MIT).

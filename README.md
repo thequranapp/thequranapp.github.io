@@ -82,6 +82,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.1.4.2027 | 1 January 2027 | Fixed: the recitation checker could not be set up, because its makers stopped offering the voice files it uses. The app now keeps its own copy. Only one size is offered. No change to the Quran text |
 | 1.1.3.2027 | 1 January 2027 | Changed: the privacy policy says that the pages are delivered through Cloudflare. No change to the Quran text |
 | 1.1.2.2027 | 1 January 2027 | Added: how to make a data protection complaint, in the privacy policy. No change to the Quran text |
 | 1.1.1.2027 | 1 January 2027 | Added: every ayah on the opening page must match a stored fingerprint each time it is shown, including the copy kept on the device, or it is left out. No change to the Quran text |
@@ -104,6 +105,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 | `index.html` | The whole app |
 | `manifest.json`, `sw.js`, `icon-192.png`, `icon-512.png`, `icon-mask.png` | Let it be installed and opened without internet. Surahs opened in the past week, or the whole Quran if you chose to keep it, are available without internet |
 | `share.jpg` | The picture shown when someone shares the link |
+| `tilawa-v3-lite-c16-l256-int8-1.onnx`, `tilawa-v5-word-microscope-int8-1.onnx`, `tilawa-licence.txt` | The recitation checker's voice files, unchanged, with their licence and credits |
 | `welcome.html` | The opening page |
 | `welcome-simple.html` | The still opening pages, for phones that can't show the moving one |
 | `mushaf-cover.webp`, `mushaf-pages.webp`, `rahel.webp`, `space.jpg`, `kaaba.webp`, `nabawi.webp` and their `-depth` files, `earth.webp` | Pictures for the opening page |
