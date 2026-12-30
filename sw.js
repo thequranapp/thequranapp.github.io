@@ -1,8 +1,10 @@
 /* Lets the installed app open without internet. The newest version is always tried first. */
-const C = "quran-app-13", F = "quran-fonts-2", LIB = "quran-lib-2", REC = "quran-rec-1";
+const C = "quran-app-14", F = "quran-fonts-2", LIB = "quran-lib-2", REC = "quran-rec-1";
 const SHELL = ["./", "manifest.json", "icon-192.png", "space.jpg"];
+/* the opening page and its pictures: useful offline, but the app installs without them */
+const MORE = ["welcome.html", "welcome-simple.html", "questions.html", "mushaf-cover.webp", "mushaf-pages.webp", "rahel.webp"];
 self.addEventListener("install", e => e.waitUntil(
-  caches.open(C).then(c => c.addAll(SHELL.map(u => new Request(u, {cache: "reload"})))).then(() => caches.open(C)).then(c => c.add("privacy.html").catch(() => {})).then(() => caches.open(C)).then(c => c.add("welcome.html").catch(() => {})).then(() => self.skipWaiting())));
+  caches.open(C).then(c => c.addAll(SHELL.map(u => new Request(u, {cache: "reload"})))).then(() => caches.open(C)).then(c => c.add("privacy.html").catch(() => {})).then(() => caches.open(C)).then(c => Promise.all(MORE.map(u => c.add(new Request(u, {cache: "reload"})).catch(() => {})))).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(
   caches.keys().then(k => Promise.all(k.filter(x => x.startsWith("quran-") && x !== C && x !== F && x !== LIB && x !== REC).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 async function page(e, at = "./") {
@@ -34,11 +36,11 @@ self.addEventListener("fetch", e => {
     const home = new URL("./", self.location).pathname;
     if (u.origin === location.origin && (u.pathname === home || u.pathname === home + "index.html")) e.respondWith(page(e));
     else if (u.origin === location.origin && u.pathname === home + "privacy.html") e.respondWith(page(e, "privacy.html"));
-    else if (u.origin === location.origin && u.pathname === home + "welcome.html") e.respondWith(page(e, "welcome.html"));
+    else if (u.origin === location.origin && MORE.some(x => x.endsWith(".html") && u.pathname === home + x)) e.respondWith(page(e, u.pathname.slice(home.length)));
   } else if (u.host === "fonts.googleapis.com" || u.host === "fonts.gstatic.com") e.respondWith(font(e));
   else if (u.host === "cdn.jsdelivr.net" && u.pathname.startsWith("/npm/@huggingface/transformers@")) e.respondWith(font(e, LIB));
   /* the recitation checker's program files, at fixed versions. The page still compares each one with its fingerprint */
   else if (u.host === "cdn.jsdelivr.net" && (u.pathname.startsWith("/npm/@tilawa/core@") || u.pathname.startsWith("/npm/onnxruntime-web@"))) e.respondWith(font(e, REC));
-  else if (u.origin === location.origin && SHELL.some(x => x !== "./" && u.pathname.endsWith("/" + x)))
+  else if (u.origin === location.origin && SHELL.concat(MORE).some(x => x !== "./" && u.pathname.endsWith("/" + x)))
     e.respondWith(asset(e));
 });

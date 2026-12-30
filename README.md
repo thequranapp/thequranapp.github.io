@@ -82,6 +82,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.0.6.2027 | 30 December 2026 | Added: a new opening page, a flight through the galaxy with a mushaf to try, which moves on by itself and can be paused; a page of common questions. Phones that can't show it, or that ask for less movement, keep the earlier opening pages. No change to the Quran text |
 | 1.0.5.2027 | 29 December 2026 | Changed: the welcome page shows the name and the verse in the same Quran font and text as the Read page, fetched from the Quran Foundation, with the earlier lettering if it cannot be reached; returning visitors can scroll for the tour. Added: Open the app on the first screen on laptops. |
 | 1.0.4.2027 | 29 December 2026 | Fixed: on the welcome page, the vowel marks on the large name now sit near their letters, and the laptop layout is balanced, including where the 3D name cannot be drawn. Changed: the terms name Qayyima in the copyright line, and the privacy email has a new subject. |\n| 1.0.3.2027 | 29 December 2026 | Fixed: the address in the privacy policy, and larger menu buttons on laptops. Changed: the welcome page no longer calls Google Fonts and names the main address for search engines. Removed: the offer to restore from My Quran App. Work saved at the old address does not move by itself; a backup file can still be restored in Settings. |
 | 1.0.2.2027 | 29 December 2026 | New welcome page of four screens, with one tap for returning visitors, and a Settings switch to turn it off. New copyright line. |
@@ -96,6 +97,10 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 | `index.html` | The whole app |
 | `manifest.json`, `sw.js`, `icon-192.png`, `icon-512.png`, `icon-mask.png` | Let it be installed and opened without internet. Surahs opened in the past week, or the whole Quran if you chose to keep it, are available without internet |
 | `share.jpg` | The picture shown when someone shares the link |
+| `welcome.html` | The opening page |
+| `welcome-simple.html` | The still opening pages, for phones that can't show the moving one |
+| `mushaf-cover.webp`, `mushaf-pages.webp`, `rahel.webp`, `space.jpg` | Pictures for the opening page |
+| `questions.html` | Common questions |
 | `privacy.html` | Privacy policy and terms of use |
 
 The app gets its text through a small server on Cloudflare, kept in the separate `quran-server` repository, which holds the Quran Foundation keys as Cloudflare secrets. No key belongs in this repository. If the server has a problem, the app uses the Quran Foundation's older service.
