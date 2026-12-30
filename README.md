@@ -82,6 +82,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.1.2.2027 | 1 January 2027 | Added: how to make a data protection complaint, in the privacy policy. No change to the Quran text |
 | 1.1.1.2027 | 1 January 2027 | Added: every ayah on the opening page must match a stored fingerprint each time it is shown, including the copy kept on the device, or it is left out. No change to the Quran text |
 | 1.1.0.2027 | 1 January 2027 | Public release. Added to the opening page: the sea with Read, Understand and Reflect, detailed scenes of Makkah and Madinah, the Earth, Learn Together (still in private testing) and a last screen with every main feature. Its sound, off until turned on, now has soft waves and three ayahs recited by Mishari Alafasy. Removed from it: the ruby and pearls and the praying figure. No change to the Quran text |
 | 1.0.9.2027 | 30 December 2026 | Changed: the app keeps its own copies of its fonts and no longer calls Google Fonts, larger links at the foot of the opening pages, and a more exact answer about the comparison with the Tanzil text. No change to the Quran text |
