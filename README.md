@@ -82,6 +82,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.0.9.2027 | 30 December 2026 | Changed: the app keeps its own copies of its fonts and no longer calls Google Fonts, larger links at the foot of the opening pages, and a more exact answer about the comparison with the Tanzil text. No change to the Quran text |
 | 1.0.8.2027 | 30 December 2026 | Changed: the contact address is now hello@qayyima.co.uk. Added: a clearer page title, a description for search engines and robots.txt. No change to the Quran text |
 | 1.0.7.2027 | 30 December 2026 | Added: the screen stays awake while the opening tour plays by itself, for up to 3 minutes. Fixed: the praying figure on the last opening screen could stay still, the developer credit was missing from the still opening pages, and a leftover word in the terms. No change to the Quran text |
 | 1.0.6.2027 | 30 December 2026 | Added: a new opening page, a flight through the galaxy with a mushaf to try, which moves on by itself and can be paused; a page of common questions. Phones that can't show it, or that ask for less movement, keep the earlier opening pages. No change to the Quran text |
@@ -103,6 +104,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 | `welcome-simple.html` | The still opening pages, for phones that can't show the moving one |
 | `mushaf-cover.webp`, `mushaf-pages.webp`, `rahel.webp`, `space.jpg` | Pictures for the opening page |
 | `questions.html` | Common questions |
+| `font-*.woff2`, `font-licences.txt` | Readex Pro, Amiri Quran and Noto Nastaliq Urdu, with their licences |
 | `robots.txt`, `sitemap.xml` | Help search engines find the pages |
 | `privacy.html` | Privacy policy and terms of use |
 
