@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qayyima.co.uk/sitemap.xml

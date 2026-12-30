@@ -1,5 +1,5 @@
 /* Lets the installed app open without internet. The newest version is always tried first. */
-const C = "quran-app-14", F = "quran-fonts-2", LIB = "quran-lib-2", REC = "quran-rec-1";
+const C = "quran-app-16", F = "quran-fonts-2", LIB = "quran-lib-2", REC = "quran-rec-1";
 const SHELL = ["./", "manifest.json", "icon-192.png", "space.jpg"];
 /* the opening page and its pictures: useful offline, but the app installs without them */
 const MORE = ["welcome.html", "welcome-simple.html", "questions.html", "mushaf-cover.webp", "mushaf-pages.webp", "rahel.webp"];
