@@ -14,7 +14,7 @@ A web app for reading, searching, reciting and memorising the Quran. It works in
 - **Search:** ask about a topic, by typing or by voice in English or Urdu, or find a word, every place it comes, and all words from the same Arabic root
 - **Recite:** checks your recitation on your own device and names a mistake within a few seconds. Recite a passage, your Hifz lesson, a whole surah or a Mushaf page, with the words hidden until you say them if you like. If you jump over a whole ayah you are told once, even a short one when the timing shows it can't have been recited. The ta'awwudh and bismillah are shown before each passage and aren't checked. If you prefer not to be distracted, all the feedback can wait until you stop. Tap a hidden word for a hint, carry on from where you stopped, and see how your mistakes change over time. Start anywhere and let the app find the place, or take a spot test on what you have memorised. Replay each marked place in your own voice and the reciter's, and share a short written summary. After one visit online the checker also opens without internet. Treat its warnings as prompts, not verdicts
 - **Hifz:** a memorisation plan with daily revision, hands-free revision, a weak-word drill, warnings about similar ayahs, talqeen (the reciter says a few words and waits for you to repeat them, then you recite the whole ayah, and the microphone can check it if you turn that on), and a map of the 604 Mushaf pages that shows what is memorised, due or weak
-- **Welcome page:** on each visit to qayyima.co.uk. First-time visitors scroll through four screens; after that one tap opens the app. It can be turned off in Settings
+- **Welcome page:** on each visit to qayyima.co.uk. First-time visitors are taken on a short tour; after that one tap opens the app. It can be turned off in Settings
 - **Opening screen:** an illuminated flower opens around the book, the bismillah appears from right to left and a gold line follows the app getting ready. It takes about two seconds, a tap skips it, and it stays still if movement is turned off on the device. Direct links go straight to their page
 - **Getting around:** a bar at the bottom with Home, Read, Prayer, Duas and More. The layout follows the width of the window by itself: on a laptop the bar becomes a menu down the side with every section in it, the pages are wider, and the surahs are listed beside Read. A line on the opening page offers what suits the time of day
 - **Daily and duas:** Al-Kahf for Friday, Ayat al-Kursi and other passages people read often, the Rabbana duas and the sajdah ayahs
@@ -82,6 +82,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.1.0.2027 | 1 January 2027 | Public release. Added to the opening page: the sea with Read, Understand and Reflect, detailed scenes of Makkah and Madinah, the Earth, Learn Together (still in private testing) and a last screen with every main feature. Its sound, off until turned on, now has soft waves and three ayahs recited by Mishari Alafasy. Removed from it: the ruby and pearls and the praying figure. No change to the Quran text |
 | 1.0.9.2027 | 30 December 2026 | Changed: the app keeps its own copies of its fonts and no longer calls Google Fonts, larger links at the foot of the opening pages, and a more exact answer about the comparison with the Tanzil text. No change to the Quran text |
 | 1.0.8.2027 | 30 December 2026 | Changed: the contact address is now hello@qayyima.co.uk. Added: a clearer page title, a description for search engines and robots.txt. No change to the Quran text |
 | 1.0.7.2027 | 30 December 2026 | Added: the screen stays awake while the opening tour plays by itself, for up to 3 minutes. Fixed: the praying figure on the last opening screen could stay still, the developer credit was missing from the still opening pages, and a leftover word in the terms. No change to the Quran text |
@@ -102,7 +103,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 | `share.jpg` | The picture shown when someone shares the link |
 | `welcome.html` | The opening page |
 | `welcome-simple.html` | The still opening pages, for phones that can't show the moving one |
-| `mushaf-cover.webp`, `mushaf-pages.webp`, `rahel.webp`, `space.jpg` | Pictures for the opening page |
+| `mushaf-cover.webp`, `mushaf-pages.webp`, `rahel.webp`, `space.jpg`, `kaaba.webp`, `nabawi.webp` and their `-depth` files, `earth.webp` | Pictures for the opening page |
 | `questions.html` | Common questions |
 | `font-*.woff2`, `font-licences.txt` | Readex Pro, Amiri Quran and Noto Nastaliq Urdu, with their licences |
 | `robots.txt`, `sitemap.xml` | Help search engines find the pages |
