@@ -1,10 +1,8 @@
 THE RECITATION CHECKER
 
 Qayyima's recitation checker is Tilawa 2.5.1 (https://github.com/yazinsai/tilawa).
-Three of its voice files are kept with this app, unchanged. The first is stored
-in three parts (-part1 to -part3), which the app joins again:
+Two of its voice files are kept with this app, unchanged:
 
-  tilawa-v3-full-c16-l256-int8-1.onnx
   tilawa-v3-lite-c16-l256-int8-1.onnx
   tilawa-v5-word-microscope-int8-1.onnx
 

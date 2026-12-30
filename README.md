@@ -82,6 +82,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.1.7.2027 | 1 January 2027 | Added: the results say when the beginning of a passage could not be followed and so was not checked, and those words are not marked as recited. Removed: the larger voice file, which was no better in tests. No change to the Quran text |
 | 1.1.6.2027 | 1 January 2027 | Fixed: a mistake in the first words of a passage could be left out. Changed: the checker starts with words only and the smaller voice file, tajwid checking is a choice marked experimental, and the results say that they are prompts, not verdicts. No change to the Quran text |
 | 1.1.5.2027 | 1 January 2027 | Fixed: the recitation checker could take the ta'awwudh and bismillah for words of the passage. Restored: the larger voice file, which can be chosen in Checking options. No change to the Quran text |
 | 1.1.4.2027 | 1 January 2027 | Fixed: the recitation checker could not be set up, because its makers stopped offering the voice files it uses. The app now keeps its own copy. Only one size is offered. No change to the Quran text |
@@ -107,7 +108,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 | `index.html` | The whole app |
 | `manifest.json`, `sw.js`, `icon-192.png`, `icon-512.png`, `icon-mask.png` | Let it be installed and opened without internet. Surahs opened in the past week, or the whole Quran if you chose to keep it, are available without internet |
 | `share.jpg` | The picture shown when someone shares the link |
-| `tilawa-v3-full-c16-l256-int8-1-part1.onnx` to `-part3.onnx`, `tilawa-v3-lite-c16-l256-int8-1.onnx`, `tilawa-v5-word-microscope-int8-1.onnx`, `tilawa-licence.txt` | The recitation checker's voice files, unchanged, with their licence and credits |
+| `tilawa-v3-lite-c16-l256-int8-1.onnx`, `tilawa-v5-word-microscope-int8-1.onnx`, `tilawa-licence.txt` | The recitation checker's voice files, unchanged, with their licence and credits |
 | `welcome.html` | The opening page |
 | `welcome-simple.html` | The still opening pages, for phones that can't show the moving one |
 | `mushaf-cover.webp`, `mushaf-pages.webp`, `rahel.webp`, `space.jpg`, `kaaba.webp`, `nabawi.webp` and their `-depth` files, `earth.webp` | Pictures for the opening page |
