@@ -82,6 +82,7 @@ From 6.0.0 the numbers mean: first number, a milestone; second, a new feature; t
 
 | Version | Date | Changes |
 | --- | --- | --- |
+| 1.3.0.2027 | 1 January 2027 | Changed: the opening tour is now one continuous flight, led from the first screen to the last by a gold thread, with a softer background sound and a lighter picture on modest phones. Learn Together now comes before Makkah. Fixed: the recitation checker opens without internet straight after it is set up; two Rabbana duas start at the dua itself; topic search says so when the text has not loaded, instead of “No ayah was found”. No change to the Quran text |
 | 1.2.2.2027 | 1 January 2027 | Changed: when the first words of a surah are not heard clearly, the recitation checker listens to them again in four ways and names a mistake only if all four agree, so a first word that was left out is named more often and a correct one is doubted less. No change to the Quran text |
 | 1.2.1.2027 | 1 January 2027 | Changed: the opening tour now shows An-Nisa 4:174 in the mushaf and Sad 38:29 in Learn Together, both recited when the sound is on, and ends with a mushaf whose light opens into the app. No change to the reader or its Quran text |
 | 1.2.0.2027 | 1 January 2027 | Added: when you stop reciting, the beginning of the passage is checked a second time, so mistakes in the first words after the ta'awwudh and bismillah are found more often. No change to the Quran text |
