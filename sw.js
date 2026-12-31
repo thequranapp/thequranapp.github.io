@@ -1,8 +1,8 @@
 /* Lets the installed app open without internet. The newest version is always tried first. */
-const C = "quran-app-29", F = "quran-fonts-3", LIB = "quran-lib-2", REC = "quran-rec-1";
+const C = "quran-app-30", F = "quran-fonts-3", LIB = "quran-lib-2", REC = "quran-rec-1";
 const SHELL = ["./", "manifest.json", "icon-192.png", "space.jpg"];
 /* the opening page and its pictures: useful offline, but the app installs without them */
-const MORE = ["welcome.html", "welcome-simple.html", "questions.html", "mushaf-cover.webp", "mushaf-pages.webp", "rahel.webp", "kaaba.webp", "kaaba-depth.webp", "nabawi.webp", "nabawi-depth.webp", "earth.webp"];
+const MORE = ["choose.html", "journey-space.webp", "journey-garden.webp", "journey-court.webp", "welcome.html", "forest.webp", "court.webp", "court-night.webp", "tour-garden.html", "tour-courtyard.html", "welcome-simple.html", "questions.html", "mushaf-cover.webp", "mushaf-pages.webp", "rahel.webp", "kaaba.webp", "kaaba-depth.webp", "nabawi.webp", "nabawi-depth.webp", "earth.webp"];
 /* the app's own fonts, kept from one version to the next. A changed font needs a new file name */
 const FONTS = ["font-readex-pro.woff2", "font-amiri-quran.woff2", "font-nastaliq-urdu.woff2"];
 self.addEventListener("install", e => e.waitUntil(
